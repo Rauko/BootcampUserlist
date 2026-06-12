@@ -3,16 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Список користувачів</title>
-    <link rel="stylesheet" href="styles.css">
+    <meta name="description" content="Список користувачів та їхніх задач">
+    <title>Користувачі та задачі</title>
+    <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
-    <main class="container">
-        <h1>Список користувачів</h1>
-        <div id="app"></div>
-    </main>
-
-    <script src="app.js"></script>
+    <header class="site-header">
+        <a class="brand" href="/" data-link>Task Manager</a>
+    </header>
+    <main id="app" class="container" aria-live="polite"></main>
+    <div id="modal-root"></div>
+    <script src="/app.js"></script>
 </body>
 </html>
-
